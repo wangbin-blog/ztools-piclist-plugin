@@ -67,7 +67,10 @@ import Header from '../components/Header/index.vue'
 
           <el-card class="links-card">
             <h2>相关链接</h2>
-            <div class="link-list">
+            <div class="link-list"> 
+              <a href="https://github.com/wangbin-blog/ztools-piclist-plugin" target="_blank" class="link-item">
+                <span>PicList 开源仓库</span>
+              </a>
               <a href="https://piclist.cn" target="_blank" class="link-item">
                 <span>PicList 官方网站</span>
               </a>
